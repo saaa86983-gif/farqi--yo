@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #dbe3ea;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .navbar{
+            width: 90%;
+            max-width: 900px;
+            background: #1f1f25;
+            padding: 15px 30px;
+            border-radius: 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo{
+            color: white;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .menu{
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .menu li a{
+            text-decoration: none;
+            color: #cfcfcf;
+            transition: 0.3s;
+        }
+
+        .menu li a:hover{
+            color: #00d9ff;
+        }
+
+        .btn{
+            background: #00d9ff;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background: #00b8d4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">LOGOBAKERY</div>
+
+        <ul class="menu">
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+
+        <a href="#" class="btn">Contact</a>
+    </div>
+
+</body>
+</html>
